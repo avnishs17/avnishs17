@@ -4,10 +4,6 @@
 
 Mumbai, India
 
-**AI Engineer · MLOps Engineer · Open to Work**
-
-Machine Learning · MLOps · GenAI Applications · GNN-based Security Research · 4 Publications
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-avnishsingh17-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/avnishsingh17)
 [![Email](https://img.shields.io/badge/Email-avnish1708%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:avnish1708@gmail.com)
 [![Resume](https://img.shields.io/badge/Resume-PDF-4285F4?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1mEotJQcisYRNje0WbdnJ0mG_JXIAwNSh/view?usp=sharing)
@@ -68,15 +64,6 @@ Interested in building practical ML and AI systems, including RAG applications, 
 
 - Two-agent pipeline: DataAnalyzer generates Python analysis code from natural language queries; CodeExecutor runs it in an isolated Docker container with automatic error recovery and on-the-fly dependency installation
 - Multi-turn conversation state persists across Streamlit sessions; visualizations generated inside Docker surface automatically to the UI
-
----
-
-### AI Travel Planner: Multi-Agent Planning System
-
-[![GitHub](https://img.shields.io/badge/GitHub-Trip__planner__AI2-181717?style=flat-square&logo=github)](https://github.com/avnishs17/Trip_planner_AI2) &nbsp;`LangGraph` `LangChain` `FastAPI` `Flask` `Groq` `Tavily` `Docker` `GKE` `GitHub Actions`
-
-- LangGraph multi-agent system with four tool-equipped agents covering weather forecasting, place search (Tavily), currency conversion, and expense calculation
-- Dual-service (FastAPI backend, Flask frontend) containerized deployment on GKE with HPA autoscaling (2-10 replicas) and Kubernetes Secrets for API key management
 
 ---
 
