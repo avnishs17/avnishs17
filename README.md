@@ -15,9 +15,9 @@ Mumbai, India
 
 ## About
 
-AI Engineer and MLOps practitioner with experience in machine learning research, GenAI applications, and cloud-native deployment. Former Junior Research Fellow at NIT Raipur, where I worked on graph-based intrusion detection using large-scale provenance data.
+AI Engineer and MLOps practitioner with experience in machine learning research, GenAI applications, and cloud-native deployment. Former Junior Research Fellow at NIT Raipur, where I worked on graph-based threat detection on system provenance graphs (DARPA E3).
 
-Interested in building practical ML and AI systems, including RAG applications, agent workflows, MLOps pipelines, and cloud-native deployment infrastructure.
+Interested in building practical ML and AI systems, including RAG applications, MLOps pipelines, and cloud-native deployment infrastructure.
 ---
 
 ## Skills
@@ -27,7 +27,7 @@ Interested in building practical ML and AI systems, including RAG applications, 
 | **Languages** | Python, SQL, Bash |
 | **ML and Deep Learning** | PyTorch, PyTorch Geometric, Scikit-learn, NumPy, Pandas |
 | **Graph ML and Cybersecurity Research** | Graph neural networks, node embeddings, provenance graphs, federated learning |
-| **LLM and Agentic AI** | LangChain, LangGraph, AutoGen, FAISS, RAG |
+| **LLM and Retrieval** | LangChain, LangGraph, FAISS, RAG |
 | **MLOps and Deployment** | Docker, Kubernetes, Redis, model serving, drift monitoring |
 | **Cloud and Infrastructure** | GCP (GKE, Artifact Registry, Workload Identity), AWS (EC2, ECR), Terraform |
 | **Security Research** | GNS3, Kali Linux, SPADE, Neo4j, attack simulation, provenance data collection |
@@ -38,13 +38,13 @@ Interested in building practical ML and AI systems, including RAG applications, 
 
 ## Projects
 
-### Enterprise Agentic RAG: Production-Grade RAG Platform
+### RAG Assistant (Kubernetes/Intel/Networking Docs)
 
-[![GitHub](https://img.shields.io/badge/GitHub-enterprise__agentic__rag-181717?style=flat-square&logo=github)](https://github.com/avnishs17/enterprise-rag) &nbsp;`LangGraph` `Qdrant` `Jina` `Portkey` `Redis` `Mem0` `Groq` `NeMo Guardrails` `RAGAS` `Docker`
+[![GitHub](https://img.shields.io/badge/GitHub-rag__assistant-181717?style=flat-square&logo=github)](https://github.com/avnishs17/rag-assistant) &nbsp;`LangGraph` `Qdrant` `Jina` `Portkey` `Redis` `Mem0` `Groq` `NeMo Guardrails` `RAGAS` `Docker`
 
-- Built an end-to-end agentic RAG system with LangGraph orchestration, intelligent document retrieval, Jina embeddings/reranking, Qdrant vector search, and LLM routing through Portkey
+- Built a RAG assistant with a LangGraph pipeline (query classifier, document retrieval, reranking, citation-grounded generation, SSE streaming), Jina embeddings/reranking, Qdrant vector search, and LLM routing through Portkey
 - Implemented model failover, Redis + Mem0 memory, intent guardrails with NeMo Guardrails and Groq Safeguard, plus deterministic and RAGAS-based evaluation
-- Added production-oriented health checks, observability, caching, retrieval evaluation, and cloud deployment workflows across the application stack
+- Added health checks, observability, caching, retrieval evaluation, and cloud deployment workflows across the application stack
 
 ---
 
@@ -55,15 +55,6 @@ Interested in building practical ML and AI systems, including RAG applications, 
 - Built a minimal coding-agent harness from scratch implementing an iterative LLM tool-calling loop with Read, Write, Edit, Rg, and Bash tools
 - Implemented in-session conversation state, multi-provider/model switching, structured tool results, Bash timeouts, tool-loop limits, and spinning-loop detection
 - Built an interactive REPL with live tool activity, command completion, Markdown rendering, and support for OpenAI-compatible endpoints including Nebius and OpenRouter
-
----
-
-### Data Insight AutoGen: Multi-Agent Analysis Platform
-
-[![GitHub](https://img.shields.io/badge/GitHub-data__insight__autogen-181717?style=flat-square&logo=github)](https://github.com/avnishs17/data_insight_autogen) &nbsp;`Streamlit` `AutoGen` `Gemini` `Docker` `Python`
-
-- Two-agent pipeline: DataAnalyzer generates Python analysis code from natural language queries; CodeExecutor runs it in an isolated Docker container with automatic error recovery and on-the-fly dependency installation
-- Multi-turn conversation state persists across Streamlit sessions; visualizations generated inside Docker surface automatically to the UI
 
 ---
 
@@ -78,12 +69,12 @@ Interested in building practical ML and AI systems, including RAG applications, 
 
 ## Publications
 
-| Type | Title | Venue | Year |
-|---|---|---|---|
-| Journal | GCN-LSTM: A Hybrid Graph Convolutional Network Model for Schizophrenia Classification | *Biomedical Signal Processing and Control*, Elsevier **(Q1 Journal)** | 2025 |
-| Conference | Advanced Persistent Threats Detection Framework for Industrial-IoT System Using Graph-Based Autoencoder and Stacking-Based Ensemble Technique | *International Symposium on Artificial Intelligence*, Springer | 2025 |
-| Conference | Fed-NODE: Federated Learning Based Threat Detection Framework for Edge-Based Industrial Internet of Things | *MIND 2025*, MNIT Jaipur | 2025 |
-| Book Chapter | Foundations of Edge Intelligence | *Edge Intelligence and Analytics for Internet of Things*, CRC Press | 2025 |
+| Type         | Title                                                                                                                                         | Venue                                                                 | Year |
+| ------------ | --------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | ---- |
+| Journal      | GCN-LSTM: A Hybrid Graph Convolutional Network Model for Schizophrenia Classification                                                         | *Biomedical Signal Processing and Control*, Elsevier **(Q1 Journal)** | 2025 |
+| Conference   | Advanced Persistent Threats Detection Framework for Industrial-IoT System Using Graph-Based Autoencoder and Stacking-Based Ensemble Technique | *International Symposium on Artificial Intelligence*, Springer        | 2025 |
+| Conference   | Fed-NODE: Federated Learning Based Threat Detection Framework for Edge-Based Industrial Internet of Things                                    | *MIND 2025*, MNIT Jaipur                                              | 2025 |
+| Book Chapter | Foundations of Edge Intelligence                                                                                                              | *Edge Intelligence and Analytics for Internet of Things*, CRC Press   | 2025 |
 
 [Full publication list](https://drive.google.com/file/d/1tE0we464Coj7r8zfQQY3Rup2JBGB4gYn/view?usp=sharing)
 
@@ -104,12 +95,12 @@ Applied graph ML and federated learning to cybersecurity datasets, with focus on
 
 - Datasets include custom SPADE/GNS3 provenance graphs, DARPA E3 (CADETS, THEIA, TRACE), StreamSpot, Unicorn, and CICAPT-IIoT 2024
 - Heterogeneous provenance graphs include process, file, and network activity with multiple edge types
-- Self-supervised GNN masked autoencoder for representation learning; binary classifiers used for malicious node detection
-- F1 score above 99% on evaluated DARPA E3 provenance datasets
+- Self-supervised GNN masked autoencoder for representation learning; stacking-ensemble classifiers for malicious node detection
+- 99.90% F1-score and 0.01% false-positive rate on DARPA E3 Theia (per ISAI 2025 paper)
 
 **Federated Threat Detection**
 
-- FedNODE workflow implemented with Flower (flwr) on EdgeIIoTSet using IID client splits
+- FedNODE workflow evaluated with Flower simulation on EdgeIIoTSet using IID client splits (Flower's built-in aggregation; client models, training, and evaluation ours)
 - Multi-class classification across 3, 5, 7, and 10 clients with fixed 10-round runs for each client configuration
 - F1 >= 0.976 across tested client configurations
 
