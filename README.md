@@ -38,7 +38,7 @@ Interested in building practical ML and AI systems, including RAG applications, 
 
 ## Projects
 
-### RAG Assistant (Kubernetes/Intel/Networking Docs)
+### RAG Assistant
 
 [![GitHub](https://img.shields.io/badge/GitHub-rag__assistant-181717?style=flat-square&logo=github)](https://github.com/avnishs17/rag-assistant) &nbsp;`LangGraph` `Qdrant` `Jina` `Portkey` `Redis` `Mem0` `Groq` `NeMo Guardrails` `RAGAS` `Docker`
 
